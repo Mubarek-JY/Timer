@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <title>Timer</title>
+</head>
+<body>
+    <p id="current"></p>
+    <script>
+        const current = document.getElementById('current');
+        let counter = 10;
+        function countdown(){
+            if(counter > 1){
+                counter--;
+                current.textContent = counter;
+            }
+            else if(counter === 1){
+                current.textContent = 'Time over';
+                clearInterval(id);
+            }
+        }
+        current.textContent = counter;
+        let id = setInterval(countdown, 1000);
+    </script>
+</body>
+</html>
